@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 302,
-  "nome": "3.2",
-  "arquivo": "launcher-302-cc33a77f.asar",
-  "tamanho": 6147160,
-  "sha256": "cc33a77fb4e3d21b773d4669b08248c4cb934034227dbfd8ff4cde41a9556c1c",
+  "build": 303,
+  "nome": "3.3",
+  "arquivo": "launcher-303-cc6c3903.asar",
+  "tamanho": 6158519,
+  "sha256": "cc6c3903f4a2889e3c843b0fe85f968ee20c597e50d8e48005e34de8dd6cf073",
   "electron": 35,
-  "texto": "Cosméticos e dancinhas para você provar na sua skin.",
-  "publicadoEm": 1798495841615
+  "texto": "Mods novos no painel da equipe e o botão de publicar liberado.",
+  "publicadoEm": 1798500657335
 }
