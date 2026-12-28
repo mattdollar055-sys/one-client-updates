@@ -1,0 +1,36 @@
+{
+  "formato": "one-mods-1",
+  "mods": [
+    {
+      "id": "onecosmeticos",
+      "nome": "Cosméticos e dancinhas",
+      "versao": "1.0.0",
+      "texto": "Tecla I abre o menu. Segure a tecla à esquerda do 1 para dançar.",
+      "arquivo": "onecosmeticos-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onecosmeticos-neoforge-",
+      "sha256": "7b35bacd70de12f92bc5ac3c87217e06893ba25e3f2e68bd3605b4893c5d9b8a",
+      "tamanho": 667569
+    },
+    {
+      "id": "dominios",
+      "nome": "Terrenos",
+      "versao": "1.0.0",
+      "texto": "Tecla H abre. /rank mostra o ranking dos terrenos.",
+      "arquivo": "terrenos-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "terrenos-neoforge-",
+      "sha256": "8dd286cfb4220606ddca8f81af6bd7d80c30079519b1c5b11e7d6d5154612aeb",
+      "tamanho": 2390682
+    },
+    {
+      "id": "oneclas",
+      "nome": "Clãs",
+      "versao": "1.0.0",
+      "texto": "Tecla Ç ou F6 abre. /c fala só com o clã.",
+      "arquivo": "oneclas-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "oneclas-neoforge-",
+      "sha256": "ab7e276ee87f82de6c60a2019aa8825ad10e00b1577c405669f31974cc0bcb11",
+      "tamanho": 611738
+    }
+  ],
+  "em": 1798500692490
+}
