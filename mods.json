@@ -106,13 +106,13 @@
     {
       "id": "onechefes",
       "nome": "Chefes",
-      "versao": "1.1.0",
+      "versao": "1.2.0",
       "texto": "/chefes abre. Guardião de Ametista e Rei Afogado, cada um na arena dele.",
-      "arquivo": "onechefes-neoforge-1.21.1-1.1.0.jar",
+      "arquivo": "onechefes-neoforge-1.21.1-1.2.0.jar",
       "prefixo": "onechefes-neoforge-",
-      "sha256": "e3f6fa3436396b83eafc00983936cdb0049a167546df360cb7d062d5ab680184",
-      "tamanho": 6482928
+      "sha256": "6e9b87e9876ed8887b53c765828c81ec7c7c88c7a63e8017d864db558db5a6da",
+      "tamanho": 7158032
     }
   ],
-  "em": 1798564933550
+  "em": 1798567180532
 }
