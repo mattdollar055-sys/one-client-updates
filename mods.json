@@ -92,7 +92,17 @@
       "prefixo": "onepasse-neoforge-",
       "sha256": "75ce20b44c583493262ad43d273096bc9e59993ed05d23efce1877186547d281",
       "tamanho": 634296
+    },
+    {
+      "id": "onesistemas",
+      "nome": "Mercado, troca e correio",
+      "versao": "1.0.0",
+      "texto": "/mercado, /troca e /correio. Os antigos saem sozinhos.",
+      "arquivo": "onesistemas-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onesistemas-neoforge-",
+      "sha256": "ac9756ec62a8501cdb34ce30be1b96c42df862f8a9774afde6df63e43ae6508e",
+      "tamanho": 240307
     }
   ],
-  "em": 1798520809848
+  "em": 1798521369099
 }
