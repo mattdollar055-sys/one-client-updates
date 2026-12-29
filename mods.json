@@ -4,33 +4,33 @@
     {
       "id": "onecosmeticos",
       "nome": "Cosméticos e dancinhas",
-      "versao": "1.2.0",
+      "versao": "1.2.1",
       "texto": "Tecla I abre o menu. Segure a tecla à esquerda do 1 para dançar.",
-      "arquivo": "onecosmeticos-neoforge-1.21.1-1.2.0.jar",
+      "arquivo": "onecosmeticos-neoforge-1.21.1-1.2.1.jar",
       "prefixo": "onecosmeticos-neoforge-",
-      "sha256": "f297a2e0963202de6e330b0648d76d285f6d71e603deea820e0d0651979a927e",
-      "tamanho": 819446
+      "sha256": "eec71c46c8f720267ffd1dbe7acb1653fa1a5d1a01281510aefd7b809696f230",
+      "tamanho": 819848
     },
     {
       "id": "dominios",
       "nome": "Terrenos",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "Tecla H abre. /rank mostra o ranking dos terrenos.",
-      "arquivo": "terrenos-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "terrenos-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "terrenos-neoforge-",
-      "sha256": "8dd286cfb4220606ddca8f81af6bd7d80c30079519b1c5b11e7d6d5154612aeb",
-      "tamanho": 2390682
+      "sha256": "b38280cf5e0299906bcf860ab611ccb49b40a399cce504ccb119190aac65323e",
+      "tamanho": 2390767
     },
     {
       "id": "oneclas",
       "nome": "Clãs",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "Tecla Ç ou F6 abre. /c fala só com o clã.",
-      "arquivo": "oneclas-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "oneclas-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "oneclas-neoforge-",
-      "sha256": "ab7e276ee87f82de6c60a2019aa8825ad10e00b1577c405669f31974cc0bcb11",
-      "tamanho": 611738
+      "sha256": "a5ac7256d538b0d50855155a9c91ef99637d7fcea953d2e8dcde392825981368",
+      "tamanho": 611354
     }
   ],
-  "em": 1798502015797
+  "em": 1798514452529
 }
