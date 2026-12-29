@@ -70,7 +70,17 @@
       "prefixo": "onecaixas-neoforge-",
       "sha256": "4b299a079e52b6de46f14e8fb32812bc6d9ff674b0160bfdaa20a2ead15a3cd4",
       "tamanho": 198030
+    },
+    {
+      "id": "onepasse",
+      "nome": "Passe",
+      "versao": "1.0.0",
+      "texto": "/passe abre. São 50 níveis, com missões do dia e da semana.",
+      "arquivo": "onepasse-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onepasse-neoforge-",
+      "sha256": "60772033eb7e2b3a30f6629f7eeed27c82baa1f1d68898572423c73745315592",
+      "tamanho": 84225
     }
   ],
-  "em": 1798516294371
+  "em": 1798516708915
 }
