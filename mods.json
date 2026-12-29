@@ -112,7 +112,17 @@
       "prefixo": "onechefes-neoforge-",
       "sha256": "a63bb7a6595f15a18dee46331e407ef9dff7fa8c673224a4aa207f4615ab8937",
       "tamanho": 8911106
+    },
+    {
+      "id": "oneplacar",
+      "nome": "Placar",
+      "versao": "1.0.0",
+      "texto": "O placar do lado da tela com bordinha, ícones e tudo alinhado. /scoreboard esconde e mostra.",
+      "arquivo": "oneplacar-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "oneplacar-neoforge-",
+      "sha256": "6e6dedc3d4d0138c780f4b47017d6d012bb86438f6abbaf1fda75cac1a0366d7",
+      "tamanho": 21954
     }
   ],
-  "em": 1798576173240
+  "em": 1798577366734
 }
