@@ -116,13 +116,23 @@
     {
       "id": "oneplacar",
       "nome": "Placar",
-      "versao": "1.3.0",
+      "versao": "1.3.1",
       "texto": "O placar do lado da tela com bordinha, ícones e tudo alinhado. /scoreboard esconde e mostra.",
-      "arquivo": "oneplacar-neoforge-1.21.1-1.3.0.jar",
+      "arquivo": "oneplacar-neoforge-1.21.1-1.3.1.jar",
       "prefixo": "oneplacar-neoforge-",
-      "sha256": "e2090e1d3d81696a96942b921b14c6b17fc0acc969b1604c9d34e948d71bfba0",
-      "tamanho": 61203
+      "sha256": "91301f1390a0cb969d772c58f3e7edf59199bc92a7c52be19620db8a74723f21",
+      "tamanho": 61007
+    },
+    {
+      "id": "oneranks",
+      "nome": "Ranks",
+      "versao": "1.0.0",
+      "texto": "/rankup abre. Dez ranks com metas dos mods e vantagens.",
+      "arquivo": "oneranks-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "oneranks-neoforge-",
+      "sha256": "08221845a498d66e60e0290a00f1f9844fe76635b13984a55b6e035cb91ad896",
+      "tamanho": 61757
     }
   ],
-  "em": 1798581359671
+  "em": 1798581580220
 }
