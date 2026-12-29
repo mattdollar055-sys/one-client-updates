@@ -96,13 +96,13 @@
     {
       "id": "onesistemas",
       "nome": "Mercado, troca e correio",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "/mercado, /troca e /correio. Os antigos saem sozinhos.",
-      "arquivo": "onesistemas-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onesistemas-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "onesistemas-neoforge-",
-      "sha256": "ac9756ec62a8501cdb34ce30be1b96c42df862f8a9774afde6df63e43ae6508e",
-      "tamanho": 240307
+      "sha256": "c97c9b2ee4b2e53fc664ed040bf731663d84b3d58dc68979bef749e3f371fb2c",
+      "tamanho": 248857
     }
   ],
-  "em": 1798521369099
+  "em": 1798521679695
 }
