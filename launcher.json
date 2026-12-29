@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 304,
-  "nome": "3.4",
-  "arquivo": "launcher-304-6c778213.asar",
-  "tamanho": 6436830,
-  "sha256": "6c7782136f733ca74eb132c573e0adf846ecc779c2ba94036d7036c34a8f9a4f",
+  "build": 305,
+  "nome": "3.5",
+  "arquivo": "launcher-305-794123ac.asar",
+  "tamanho": 6438266,
+  "sha256": "794123accd4fcdcd8d764058d198d72047aa743f4773fe4be85cf99ed9c373dc",
   "electron": 35,
-  "texto": "Senha na conta, músicas novas nas dancinhas e cosméticos que entram com você no mundo",
-  "publicadoEm": 1798502799817
+  "texto": "Tira do jogo os mods antigos que já têm versão nova",
+  "publicadoEm": 1798519023850
 }
