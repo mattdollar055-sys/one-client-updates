@@ -116,13 +116,13 @@
     {
       "id": "oneplacar",
       "nome": "Placar",
-      "versao": "1.0.0",
+      "versao": "1.1.0",
       "texto": "O placar do lado da tela com bordinha, ícones e tudo alinhado. /scoreboard esconde e mostra.",
-      "arquivo": "oneplacar-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "oneplacar-neoforge-1.21.1-1.1.0.jar",
       "prefixo": "oneplacar-neoforge-",
-      "sha256": "6e6dedc3d4d0138c780f4b47017d6d012bb86438f6abbaf1fda75cac1a0366d7",
-      "tamanho": 21954
+      "sha256": "7f8820511beaba23cd0371402c841d50d1796da2f041bc414fecb70d19cc54bf",
+      "tamanho": 91265
     }
   ],
-  "em": 1798577366734
+  "em": 1798580872195
 }
