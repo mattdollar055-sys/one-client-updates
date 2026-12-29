@@ -70,12 +70,12 @@
     {
       "id": "onecaixas",
       "nome": "Caixas",
-      "versao": "1.2.0",
-      "texto": "/caixas mostra os prêmios. /caixas dar entrega chaves e caixas para os jogadores.",
-      "arquivo": "onecaixas-neoforge-1.21.1-1.2.0.jar",
+      "versao": "1.3.0",
+      "texto": "/caixas mostra os prêmios. /caixas chave dá chaves para um jogador.",
+      "arquivo": "onecaixas-neoforge-1.21.1-1.3.0.jar",
       "prefixo": "onecaixas-neoforge-",
-      "sha256": "f239d15dca60fafdbd69a3ce47c2d4cb79189e5fe43de5c7d8976c901b6392df",
-      "tamanho": 665221,
+      "sha256": "bc218af04198d586dcdf465e813d6cb4b7acf15449fb2743b8b1aa35062a55f8",
+      "tamanho": 2901750,
       "aposenta": [
         {
           "nome": "Artemis Crates",
@@ -94,5 +94,5 @@
       "tamanho": 634296
     }
   ],
-  "em": 1798519583533
+  "em": 1798520349411
 }
