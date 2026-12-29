@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 306,
-  "nome": "3.6",
-  "arquivo": "launcher-306-4edfde1e.asar",
-  "tamanho": 6442525,
-  "sha256": "4edfde1ebe2d72ab750be5eb9211ba40ce0cf7206d8993cc944177c38e148613",
+  "build": 307,
+  "nome": "3.7",
+  "arquivo": "launcher-307-1c809eae.asar",
+  "tamanho": 8772000,
+  "sha256": "1c809eae930cadf4722de0466eaf08e8c7a8144e7fffb51fa9ba6d05579a683f",
   "electron": 35,
-  "texto": "Criar conta pirata direto no launcher",
-  "publicadoEm": 1798569225346
+  "texto": "38 cosméticos novos: chapéus, mochilas, capas animadas, roupas e luvas",
+  "publicadoEm": 1798585877628
 }
