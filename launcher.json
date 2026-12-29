@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 303,
-  "nome": "3.3",
-  "arquivo": "launcher-303-cc6c3903.asar",
-  "tamanho": 6158519,
-  "sha256": "cc6c3903f4a2889e3c843b0fe85f968ee20c597e50d8e48005e34de8dd6cf073",
+  "build": 304,
+  "nome": "3.4",
+  "arquivo": "launcher-304-6c778213.asar",
+  "tamanho": 6436830,
+  "sha256": "6c7782136f733ca74eb132c573e0adf846ecc779c2ba94036d7036c34a8f9a4f",
   "electron": 35,
-  "texto": "Mods novos no painel da equipe e o botão de publicar liberado.",
-  "publicadoEm": 1798500657335
+  "texto": "Senha na conta, músicas novas nas dancinhas e cosméticos que entram com você no mundo",
+  "publicadoEm": 1798502799817
 }
