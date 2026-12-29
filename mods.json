@@ -30,7 +30,27 @@
       "prefixo": "oneclas-neoforge-",
       "sha256": "a5ac7256d538b0d50855155a9c91ef99637d7fcea953d2e8dcde392825981368",
       "tamanho": 611354
+    },
+    {
+      "id": "onelogin",
+      "nome": "Login",
+      "versao": "1.0.0",
+      "texto": "Quem entrou no launcher com senha não precisa de /login.",
+      "arquivo": "onelogin-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onelogin-neoforge-",
+      "sha256": "565c72d7c5a2763dd0eca4b53ab26da9904f21b428ce5afb82efdedd1841f3c0",
+      "tamanho": 97375
+    },
+    {
+      "id": "onecontrole",
+      "nome": "Teclas livres",
+      "versao": "1.0.0",
+      "texto": "Fecha a Central ONE e solta as teclas O, K e L.",
+      "arquivo": "onecontrole-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onecontrole-neoforge-",
+      "sha256": "06452284ab0bff52d4af987defcfb18f80f4872affce02fbaef9d1b0813362cf",
+      "tamanho": 5974
     }
   ],
-  "em": 1798514452529
+  "em": 1798514877816
 }
