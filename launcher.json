@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 307,
-  "nome": "3.7",
-  "arquivo": "launcher-307-1c809eae.asar",
-  "tamanho": 8772000,
-  "sha256": "1c809eae930cadf4722de0466eaf08e8c7a8144e7fffb51fa9ba6d05579a683f",
+  "build": 308,
+  "nome": "3.8",
+  "arquivo": "launcher-308-0ae4ef4e.asar",
+  "tamanho": 8785513,
+  "sha256": "0ae4ef4e3d0ec9180fe4a7cb7f15c0590304c8ddc0afb6db74be932cd44b7840",
   "electron": 35,
-  "texto": "38 cosméticos novos: chapéus, mochilas, capas animadas, roupas e luvas",
-  "publicadoEm": 1798585877628
+  "texto": "Mascote senta no chapéu e nada mais se atravessa",
+  "publicadoEm": 1798587569815
 }
