@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 308,
-  "nome": "3.8",
-  "arquivo": "launcher-308-0ae4ef4e.asar",
-  "tamanho": 8785513,
-  "sha256": "0ae4ef4e3d0ec9180fe4a7cb7f15c0590304c8ddc0afb6db74be932cd44b7840",
+  "build": 309,
+  "nome": "3.9",
+  "arquivo": "launcher-309-0f9468e7.asar",
+  "tamanho": 8806113,
+  "sha256": "0f9468e7aaa84eaa0313f4c5b960ee7ca8372331288b091cbbac527c9738afbc",
   "electron": 35,
-  "texto": "Mascote senta no chapéu e nada mais se atravessa",
-  "publicadoEm": 1798587569815
+  "texto": "Mochilas, roupas e mascotes não se atravessam mais",
+  "publicadoEm": 1798588224275
 }
