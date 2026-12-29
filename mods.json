@@ -19,17 +19,23 @@
       "arquivo": "terrenos-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "terrenos-neoforge-",
       "sha256": "b38280cf5e0299906bcf860ab611ccb49b40a399cce504ccb119190aac65323e",
-      "tamanho": 2390767
+      "tamanho": 2390767,
+      "aposenta": [
+        {
+          "nome": "Artemis Lands",
+          "prefixo": "ArtemisLands-"
+        }
+      ]
     },
     {
       "id": "oneclas",
       "nome": "Clãs",
-      "versao": "1.0.1",
+      "versao": "1.0.2",
       "texto": "Tecla Ç ou F6 abre. /c fala só com o clã.",
-      "arquivo": "oneclas-neoforge-1.21.1-1.0.1.jar",
+      "arquivo": "oneclas-neoforge-1.21.1-1.0.2.jar",
       "prefixo": "oneclas-neoforge-",
-      "sha256": "a5ac7256d538b0d50855155a9c91ef99637d7fcea953d2e8dcde392825981368",
-      "tamanho": 611354
+      "sha256": "31ebdb474237a95b1ca66e152de5644f9ee7a927a24739610b23044496b9a597",
+      "tamanho": 611566
     },
     {
       "id": "onelogin",
@@ -69,18 +75,24 @@
       "arquivo": "onecaixas-neoforge-1.21.1-1.1.0.jar",
       "prefixo": "onecaixas-neoforge-",
       "sha256": "91fed567c1c49f536c2dd4a376182216530821faecea4f3404ae8498c0ff2d3d",
-      "tamanho": 656212
+      "tamanho": 656212,
+      "aposenta": [
+        {
+          "nome": "Artemis Crates",
+          "prefixo": "ArtemisCrates-NeoForge-"
+        }
+      ]
     },
     {
       "id": "onepasse",
       "nome": "Passe",
-      "versao": "1.1.0",
+      "versao": "1.1.1",
       "texto": "/passe abre. São 50 níveis, com missões do dia e da semana.",
-      "arquivo": "onepasse-neoforge-1.21.1-1.1.0.jar",
+      "arquivo": "onepasse-neoforge-1.21.1-1.1.1.jar",
       "prefixo": "onepasse-neoforge-",
-      "sha256": "2391586047e53c137cda8a12dedf8dbaa99d4cafed743efc7ac0d161296c4ae7",
-      "tamanho": 634053
+      "sha256": "75ce20b44c583493262ad43d273096bc9e59993ed05d23efce1877186547d281",
+      "tamanho": 634296
     }
   ],
-  "em": 1798518428219
+  "em": 1798519214424
 }
