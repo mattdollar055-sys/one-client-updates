@@ -4,12 +4,12 @@
     {
       "id": "onecosmeticos",
       "nome": "Cosméticos e dancinhas",
-      "versao": "1.3.1",
+      "versao": "1.4.0",
       "texto": "Tecla I abre o menu. Segure a tecla à esquerda do 1 para dançar.",
-      "arquivo": "onecosmeticos-neoforge-1.21.1-1.3.1.jar",
+      "arquivo": "onecosmeticos-neoforge-1.21.1-1.4.0.jar",
       "prefixo": "onecosmeticos-neoforge-",
-      "sha256": "5bd00e274ac843daf9172ce5d8bb3a4a8c60566f3bfa6dd8c9eba08e49d66f68",
-      "tamanho": 845797
+      "sha256": "dcc6368a886f57f9da63c836df545b48213545bfe1ddaf70a12350705c0e190f",
+      "tamanho": 1355817
     },
     {
       "id": "dominios",
@@ -64,23 +64,23 @@
     {
       "id": "onecaixas",
       "nome": "Caixas",
-      "versao": "1.0.0",
+      "versao": "1.1.0",
       "texto": "/caixas mostra os prêmios. As caixas e chaves estão no criativo, aba ONE Caixas.",
-      "arquivo": "onecaixas-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onecaixas-neoforge-1.21.1-1.1.0.jar",
       "prefixo": "onecaixas-neoforge-",
-      "sha256": "4b299a079e52b6de46f14e8fb32812bc6d9ff674b0160bfdaa20a2ead15a3cd4",
-      "tamanho": 198030
+      "sha256": "91fed567c1c49f536c2dd4a376182216530821faecea4f3404ae8498c0ff2d3d",
+      "tamanho": 656212
     },
     {
       "id": "onepasse",
       "nome": "Passe",
-      "versao": "1.0.0",
+      "versao": "1.1.0",
       "texto": "/passe abre. São 50 níveis, com missões do dia e da semana.",
-      "arquivo": "onepasse-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onepasse-neoforge-1.21.1-1.1.0.jar",
       "prefixo": "onepasse-neoforge-",
-      "sha256": "60772033eb7e2b3a30f6629f7eeed27c82baa1f1d68898572423c73745315592",
-      "tamanho": 84225
+      "sha256": "2391586047e53c137cda8a12dedf8dbaa99d4cafed743efc7ac0d161296c4ae7",
+      "tamanho": 634053
     }
   ],
-  "em": 1798516708915
+  "em": 1798518428219
 }
