@@ -60,7 +60,17 @@
       "prefixo": "onemissoes-neoforge-",
       "sha256": "df9dbe5e31f6c3098e49829f47fe220dc765b3e4124f615a3977b0368b9e4d04",
       "tamanho": 84750
+    },
+    {
+      "id": "onecaixas",
+      "nome": "Caixas",
+      "versao": "1.0.0",
+      "texto": "/caixas mostra os prêmios. As caixas e chaves estão no criativo, aba ONE Caixas.",
+      "arquivo": "onecaixas-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onecaixas-neoforge-",
+      "sha256": "4b299a079e52b6de46f14e8fb32812bc6d9ff674b0160bfdaa20a2ead15a3cd4",
+      "tamanho": 198030
     }
   ],
-  "em": 1798515603134
+  "em": 1798516294371
 }
