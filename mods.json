@@ -4,12 +4,12 @@
     {
       "id": "onecosmeticos",
       "nome": "Cosméticos e dancinhas",
-      "versao": "1.6.0",
+      "versao": "1.7.0",
       "texto": "Tecla I abre o menu. Segure a tecla à esquerda do 1 para dançar.",
-      "arquivo": "onecosmeticos-neoforge-1.21.1-1.6.0.jar",
+      "arquivo": "onecosmeticos-neoforge-1.21.1-1.7.0.jar",
       "prefixo": "onecosmeticos-neoforge-",
-      "sha256": "fcab8cb8475c700ea9bf07e82a6c6ca0d85272ac0c167facdc298a50356bd5ad",
-      "tamanho": 2920376
+      "sha256": "85adc7dce56a922b36fccea324795b3a4877c66a3d19fc32fca25a34bb37ba3e",
+      "tamanho": 3467433
     },
     {
       "id": "dominios",
@@ -134,5 +134,5 @@
       "tamanho": 61757
     }
   ],
-  "em": 1798590504520
+  "em": 1798592772235
 }
