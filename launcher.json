@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 311,
-  "nome": "3.11",
-  "arquivo": "launcher-311-14abdc17.asar",
-  "tamanho": 10503807,
-  "sha256": "14abdc1736af9a885f103a12b97939c01ce0748c9bec3375cecead38cbf2d7fb",
+  "build": 312,
+  "nome": "3.12",
+  "arquivo": "launcher-312-1c40c925.asar",
+  "tamanho": 12175760,
+  "sha256": "1c40c925afb6324eb414f8bd0c725bf294cdf58e9b2a04bc71709d940206d503",
   "electron": 35,
-  "texto": "Conjuntos combinando, pets novos, saias e pantufas",
-  "publicadoEm": 1798590624897
+  "texto": "8 conjuntos novos: Ninja, Samurai, Pirata, Mecha, Alfa, Inventor, Caçador e Minerador, com 11 pets.",
+  "publicadoEm": 1798592722649
 }
