@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 312,
-  "nome": "3.12",
-  "arquivo": "launcher-312-1c40c925.asar",
-  "tamanho": 12175760,
-  "sha256": "1c40c925afb6324eb414f8bd0c725bf294cdf58e9b2a04bc71709d940206d503",
+  "build": 313,
+  "nome": "3.13",
+  "arquivo": "launcher-313-44da5fdb.asar",
+  "tamanho": 14598431,
+  "sha256": "44da5fdb5f54c4d470e261f77fefaf08bd874a20584b6e356be43d260f7eb2b6",
   "electron": 35,
-  "texto": "8 conjuntos novos: Ninja, Samurai, Pirata, Mecha, Alfa, Inventor, Caçador e Minerador, com 11 pets.",
-  "publicadoEm": 1798592722649
+  "texto": "Cães de duas cabeças, tigres, fantasmas, punhos de energia em 10 cores e laços de cabelo.",
+  "publicadoEm": 1798593791939
 }
