@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 310,
-  "nome": "3.10",
-  "arquivo": "launcher-310-ec13a3a6.asar",
-  "tamanho": 8805991,
-  "sha256": "ec13a3a6d23aba317902b10c53c864d224cb898f0f7a958e76573787605a4f97",
+  "build": 311,
+  "nome": "3.11",
+  "arquivo": "launcher-311-14abdc17.asar",
+  "tamanho": 10503807,
+  "sha256": "14abdc1736af9a885f103a12b97939c01ce0748c9bec3375cecead38cbf2d7fb",
   "electron": 35,
-  "texto": "Mascote senta em cima de qualquer chapéu",
-  "publicadoEm": 1798588911565
+  "texto": "Conjuntos combinando, pets novos, saias e pantufas",
+  "publicadoEm": 1798590624897
 }
