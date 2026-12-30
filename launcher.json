@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 313,
-  "nome": "3.13",
-  "arquivo": "launcher-313-44da5fdb.asar",
-  "tamanho": 14598431,
-  "sha256": "44da5fdb5f54c4d470e261f77fefaf08bd874a20584b6e356be43d260f7eb2b6",
+  "build": 314,
+  "nome": "3.14",
+  "arquivo": "launcher-314-50d59a67.asar",
+  "tamanho": 20548072,
+  "sha256": "50d59a671971dcf46e01424de8f56bafdbe34f0deb67e5e1aab27673fc105768",
   "electron": 35,
-  "texto": "Cães de duas cabeças, tigres, fantasmas, punhos de energia em 10 cores e laços de cabelo.",
-  "publicadoEm": 1798593791939
+  "texto": "7 capas animadas em HD: Gatinho de Natal, 6 7, Buraco Negro, Olho de Dragão, Lobo da Lua, Ronin e Águas-vivas.",
+  "publicadoEm": 1798594587268
 }
