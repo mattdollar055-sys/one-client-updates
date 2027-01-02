@@ -245,12 +245,28 @@
       "id": "onetab",
       "nome": "Tab dos jogadores",
       "versao": "1.1.0",
-      "texto": "Segure TAB: rosto, tag, clã, rank e sinal de cada um, com a equipe em cima.",
+      "texto": "Segure TAB: rosto, tag, clã, rank e sinal de cada um, com a equipe em cima. /afk mostra que você saiu.",
       "arquivo": "onetab-neoforge-1.21.1-1.1.0.jar",
       "prefixo": "onetab-neoforge-",
       "sha256": "286b25dad8e55561eafdc377507c6339e6ddf437231f845fcdc22c9eab289fcb",
       "tamanho": 30245
+    },
+    {
+      "id": "oneloja",
+      "nome": "Loja",
+      "versao": "1.0.0",
+      "texto": "/loja abre a barraca: blocos, minérios de todos os mods, máquinas, cabos e painéis solares.",
+      "arquivo": "oneloja-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "oneloja-neoforge-",
+      "sha256": "d3de5ba5af2f6c54192d90892063acaea0b6635a5e944ffae8192f114933e7df",
+      "tamanho": 105552,
+      "aposenta": [
+        {
+          "nome": "ArtemisLoja",
+          "prefixo": "ArtemisLoja-"
+        }
+      ]
     }
   ],
-  "em": 1798921585800
+  "em": 1798922339505
 }
