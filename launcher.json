@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 316,
-  "nome": "3.16",
-  "arquivo": "launcher-316-fb461a48.asar",
-  "tamanho": 23148054,
-  "sha256": "fb461a48d1587faf6421b4685efaed9f9278a2548de61fa5596175943a6256f8",
+  "build": 317,
+  "nome": "3.17",
+  "arquivo": "launcher-317-46bfb650.asar",
+  "tamanho": 23185600,
+  "sha256": "46bfb650798c72b0365b12c20cdbda2dc3d3c711c602358e0415c873e626540e",
   "electron": 35,
-  "texto": "Aba Capas nova: compre direto aqui, sem vincular conta. Oito capas novas.",
-  "publicadoEm": 1798854820168
+  "texto": "Telas maiores, mais opções de FPS e só a capa comprada fica liberada.",
+  "publicadoEm": 1798867197200
 }
