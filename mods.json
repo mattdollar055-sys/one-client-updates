@@ -142,7 +142,23 @@
       "prefixo": "oneranks-neoforge-",
       "sha256": "16090c2546cf9f915020a7e2c96e784e8c276d77f7ae672dae8d4ce5fd7c96b3",
       "tamanho": 61788
+    },
+    {
+      "id": "onecrafts",
+      "nome": "Bancada de crafts",
+      "versao": "1.0.0",
+      "texto": "/crafts abre, só para a equipe. Bloqueia e muda crafts e bane itens.",
+      "arquivo": "onecrafts-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onecrafts-neoforge-",
+      "sha256": "68897d26d3e483cc952d38796a3b9995c76abdf5c9cef5e413b5a3346a365d17",
+      "tamanho": 101886,
+      "aposenta": [
+        {
+          "nome": "OneCraftManager",
+          "prefixo": "OneCraftManager-"
+        }
+      ]
     }
   ],
-  "em": 1798868979119
+  "em": 1798870531464
 }
