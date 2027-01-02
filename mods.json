@@ -136,12 +136,12 @@
     {
       "id": "oneranks",
       "nome": "Ranks",
-      "versao": "2.0.0",
+      "versao": "2.0.1",
       "texto": "/rankup abre. Doze ranks: cada um abre um mundo novo e dá mais vantagens.",
-      "arquivo": "oneranks-neoforge-1.21.1-2.0.0.jar",
+      "arquivo": "oneranks-neoforge-1.21.1-2.0.1.jar",
       "prefixo": "oneranks-neoforge-",
-      "sha256": "86a18d0d48eefb322582fe960e8e3ab525417ae916d5bb653a1db2fd86be6d3d",
-      "tamanho": 65148
+      "sha256": "1a44d4f94bb18716254f0b51735154087e17ceb460bff57cd409b24fdf41c8bc",
+      "tamanho": 67233
     },
     {
       "id": "onecrafts",
@@ -252,5 +252,5 @@
       "tamanho": 25732
     }
   ],
-  "em": 1798917903443
+  "em": 1798918923285
 }
