@@ -4,12 +4,12 @@
     {
       "id": "onecosmeticos",
       "nome": "Cosméticos e dancinhas",
-      "versao": "2.0.3",
+      "versao": "2.0.4",
       "texto": "Tecla I abre o menu. Segure a tecla à esquerda do 1 para dançar.",
-      "arquivo": "onecosmeticos-neoforge-1.21.1-2.0.3.jar",
+      "arquivo": "onecosmeticos-neoforge-1.21.1-2.0.4.jar",
       "prefixo": "onecosmeticos-neoforge-",
-      "sha256": "86a69321bcd54341ed95f98a0f60153f65a92cc0006cebab5c245c15f5085d39",
-      "tamanho": 27097875
+      "sha256": "231ecfa1b05b920eb81878ff272427e2c822ee243ba6fe921d6ffe3d54f7238b",
+      "tamanho": 27099034
     },
     {
       "id": "dominios",
@@ -240,7 +240,17 @@
       "prefixo": "onetempo-neoforge-",
       "sha256": "4d8a96425261d30c3a19ebcdc2a4f2bcfaf84773e245cc28bb881690b6e111e4",
       "tamanho": 66998
+    },
+    {
+      "id": "onetab",
+      "nome": "Tab dos jogadores",
+      "versao": "1.0.0",
+      "texto": "Segure TAB: rosto, tag, clã, rank e sinal de cada um, com a equipe em cima.",
+      "arquivo": "onetab-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onetab-neoforge-",
+      "sha256": "64d90a345bb2d823f02004ab6ceaaaf90c67f1f4f8560586c4183e9d42a8da5e",
+      "tamanho": 25732
     }
   ],
-  "em": 1798914825328
+  "em": 1798916437890
 }
