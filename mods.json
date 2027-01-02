@@ -174,7 +174,23 @@
           "prefixo": "ArtemisSafeZone-"
         }
       ]
+    },
+    {
+      "id": "onetags",
+      "nome": "Tags",
+      "versao": "2.0.0",
+      "texto": "/tags para escolher a sua, /tagadmin para a equipe criar tags animadas e dar permissões.",
+      "arquivo": "onetags-neoforge-1.21.1-2.0.0.jar",
+      "prefixo": "onetags-neoforge-",
+      "sha256": "eeedf0f9f918c297789f0091f39bc81566b56223de1672fb47abfd6a528a15e8",
+      "tamanho": 144871,
+      "aposenta": [
+        {
+          "nome": "ArtemisTags",
+          "prefixo": "ArtemisTags-"
+        }
+      ]
     }
   ],
-  "em": 1798872355745
+  "em": 1798873968053
 }
