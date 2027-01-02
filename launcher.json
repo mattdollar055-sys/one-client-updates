@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 315,
-  "nome": "3.15",
-  "arquivo": "launcher-315-d169beda.asar",
-  "tamanho": 19862748,
-  "sha256": "d169beda0a48f1c0d87420af057335bfddd72768cf218569a9aa76c10698c470",
+  "build": 316,
+  "nome": "3.16",
+  "arquivo": "launcher-316-fb461a48.asar",
+  "tamanho": 23148054,
+  "sha256": "fb461a48d1587faf6421b4685efaed9f9278a2548de61fa5596175943a6256f8",
   "electron": 35,
-  "texto": "Capas sem nada no pescoço: agora é só a capa.",
-  "publicadoEm": 1798595102312
+  "texto": "Aba Capas nova: compre direto aqui, sem vincular conta. Oito capas novas.",
+  "publicadoEm": 1798854820168
 }
