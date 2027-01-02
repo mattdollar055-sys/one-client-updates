@@ -146,12 +146,12 @@
     {
       "id": "onecrafts",
       "nome": "Bancada de crafts",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "/crafts abre, só para a equipe. Bloqueia e muda crafts e bane itens.",
-      "arquivo": "onecrafts-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onecrafts-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "onecrafts-neoforge-",
-      "sha256": "68897d26d3e483cc952d38796a3b9995c76abdf5c9cef5e413b5a3346a365d17",
-      "tamanho": 101886,
+      "sha256": "8c9632b478da9127b246cb20249170eb008d4bd69e454aa1f7f1b1476f470fc7",
+      "tamanho": 101906,
       "aposenta": [
         {
           "nome": "OneCraftManager",
@@ -162,12 +162,12 @@
     {
       "id": "onezonas",
       "nome": "Zonas protegidas",
-      "versao": "1.1.1",
+      "versao": "1.1.2",
       "texto": "/zonas abre, só para a equipe. Áreas protegidas com nome na chegada e arenas de PvP sem fuga.",
-      "arquivo": "onezonas-neoforge-1.21.1-1.1.1.jar",
+      "arquivo": "onezonas-neoforge-1.21.1-1.1.2.jar",
       "prefixo": "onezonas-neoforge-",
-      "sha256": "e1639ea54f71d3699c61b2ca965e09323fbcc37f06770a49cadc0611d6c9850d",
-      "tamanho": 126575,
+      "sha256": "53b7e5dfb9671e86fede26967122235a4e9ea31fe4e5d343327daa0d68d0f324",
+      "tamanho": 126548,
       "aposenta": [
         {
           "nome": "ArtemisSafeZone",
@@ -178,12 +178,12 @@
     {
       "id": "onetags",
       "nome": "Tags",
-      "versao": "2.0.1",
+      "versao": "2.0.2",
       "texto": "/tags para escolher a sua, /tagadmin para a equipe criar tags animadas e dar permissões.",
-      "arquivo": "onetags-neoforge-1.21.1-2.0.1.jar",
+      "arquivo": "onetags-neoforge-1.21.1-2.0.2.jar",
       "prefixo": "onetags-neoforge-",
-      "sha256": "e412b15ced5ef9dcf8ef2ef9fa135a407aa8fd1228e5147406d8643fc462a8dc",
-      "tamanho": 146178,
+      "sha256": "b1980780c0e802627d3e767a537d7ead62c52ba8e380eeacdfc254f209cd4a79",
+      "tamanho": 146176,
       "aposenta": [
         {
           "nome": "ArtemisTags",
@@ -194,22 +194,22 @@
     {
       "id": "onemundos",
       "nome": "Mundos e mina",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "/mundos abre. A mina nasce de novo a cada hora, e a equipe refaz qualquer mundo quando faltar minério.",
-      "arquivo": "onemundos-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onemundos-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "onemundos-neoforge-",
-      "sha256": "07a05ad1d2f34711fb29d2c07d1397b0f58d41d8243174f6f1806c46d8cd454a",
-      "tamanho": 78102
+      "sha256": "e874b8cae4b4a1a2eda92ec49a7cbbc108b9c3ff03cbe27d1ddd2775e77821a1",
+      "tamanho": 78096
     },
     {
       "id": "onechat",
       "nome": "Chat",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "Abas para global, local, clã, tell, mercado e avisos. /chat escolhe o que aparece e /bemvindo abre a carta de chegada.",
-      "arquivo": "onechat-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onechat-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "onechat-neoforge-",
-      "sha256": "072ff597ee783b63459c54fd7dfb688f5e2b32f3805c55f3eb189b5bf0a06877",
-      "tamanho": 131592,
+      "sha256": "3189590919ddd4270f6c99fe66aabe3945bdbb45d88b86feb44c647977481d9e",
+      "tamanho": 131580,
       "aposenta": [
         {
           "nome": "ArtemisChat",
@@ -242,5 +242,5 @@
       "tamanho": 66998
     }
   ],
-  "em": 1798914241881
+  "em": 1798914825328
 }
