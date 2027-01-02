@@ -178,12 +178,12 @@
     {
       "id": "onetags",
       "nome": "Tags",
-      "versao": "2.0.3",
+      "versao": "2.0.4",
       "texto": "/tags para escolher a sua, /tagadmin para a equipe criar tags animadas e dar permissões.",
-      "arquivo": "onetags-neoforge-1.21.1-2.0.3.jar",
+      "arquivo": "onetags-neoforge-1.21.1-2.0.4.jar",
       "prefixo": "onetags-neoforge-",
-      "sha256": "b16586efc8662c61a748c3917deba89725e35ce84a23677bdcae928063f0784d",
-      "tamanho": 146957,
+      "sha256": "5115989d2562cb47a0eabed621e3a12d72a0ca6564c21166cd103cd47c1a915f",
+      "tamanho": 148268,
       "aposenta": [
         {
           "nome": "ArtemisTags",
@@ -234,23 +234,23 @@
     {
       "id": "onetempo",
       "nome": "Tempo online",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "/tempo abre. Cada hora jogada dá moedas e horas para gastar na lojinha.",
-      "arquivo": "onetempo-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onetempo-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "onetempo-neoforge-",
-      "sha256": "4d8a96425261d30c3a19ebcdc2a4f2bcfaf84773e245cc28bb881690b6e111e4",
-      "tamanho": 66998
+      "sha256": "f42fb5d6c1a280cece728254fb7a50d90b62185ed50390ed01ad1fe44b5046b0",
+      "tamanho": 67215
     },
     {
       "id": "onetab",
       "nome": "Tab dos jogadores",
-      "versao": "1.0.0",
+      "versao": "1.1.0",
       "texto": "Segure TAB: rosto, tag, clã, rank e sinal de cada um, com a equipe em cima.",
-      "arquivo": "onetab-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onetab-neoforge-1.21.1-1.1.0.jar",
       "prefixo": "onetab-neoforge-",
-      "sha256": "64d90a345bb2d823f02004ab6ceaaaf90c67f1f4f8560586c4183e9d42a8da5e",
-      "tamanho": 25732
+      "sha256": "286b25dad8e55561eafdc377507c6339e6ddf437231f845fcdc22c9eab289fcb",
+      "tamanho": 30245
     }
   ],
-  "em": 1798920007978
+  "em": 1798921585800
 }
