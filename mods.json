@@ -116,12 +116,12 @@
     {
       "id": "onespawn",
       "nome": "Spawn",
-      "versao": "2.0.0",
-      "texto": "Ilha com arena, portais, pódio do top 3 e barracas. Da equipe, /onespawn define o spawn ali.",
-      "arquivo": "onespawn-neoforge-1.21.1-2.0.0.jar",
+      "versao": "3.0.0",
+      "texto": "Spawn nas costas de uma tartaruga gigante: praça, árvore com o ONE, portais dentro do casco, arena e barracas. Da equipe, /onespawn define o spawn ali.",
+      "arquivo": "onespawn-neoforge-1.21.1-3.0.0.jar",
       "prefixo": "onespawn-neoforge-",
-      "sha256": "a9d7721de4cc27583b1171a15a7e9a8094c28fa138ac0515d54ff9bb84154a8f",
-      "tamanho": 1106518
+      "sha256": "c4389a2645934c502796d9c4365a620eb3c08668609dd6115d32cc32b288c9cf",
+      "tamanho": 744907
     },
     {
       "id": "oneplacar",
@@ -144,5 +144,5 @@
       "tamanho": 61788
     }
   ],
-  "em": 1798863952465
+  "em": 1798865624779
 }
