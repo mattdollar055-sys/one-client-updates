@@ -116,12 +116,12 @@
     {
       "id": "onespawn",
       "nome": "Spawn",
-      "versao": "1.0.0",
-      "texto": "A ilha do spawn se constrói sozinha. Da equipe, /onespawn leva até lá e define o spawn.",
-      "arquivo": "onespawn-neoforge-1.21.1-1.0.0.jar",
+      "versao": "1.1.0",
+      "texto": "Ilha com arena, portais, pódio do top 3 e barracas. Da equipe, /onespawn define o spawn ali.",
+      "arquivo": "onespawn-neoforge-1.21.1-1.1.0.jar",
       "prefixo": "onespawn-neoforge-",
-      "sha256": "d2d09a0fa8d72299af3a6a7f22336dd7bc1cdcbe8d91170e8f8b4d5337d4294a",
-      "tamanho": 234921
+      "sha256": "8a55bd8fc21ea45b16521503380dc94adcc5f4cd15f8ef5a9b4116d5afa1212d",
+      "tamanho": 778079
     },
     {
       "id": "oneplacar",
@@ -136,13 +136,13 @@
     {
       "id": "oneranks",
       "nome": "Ranks",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "/rankup abre. Dez ranks com metas dos mods e vantagens.",
-      "arquivo": "oneranks-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "oneranks-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "oneranks-neoforge-",
-      "sha256": "08221845a498d66e60e0290a00f1f9844fe76635b13984a55b6e035cb91ad896",
-      "tamanho": 61757
+      "sha256": "16090c2546cf9f915020a7e2c96e784e8c276d77f7ae672dae8d4ce5fd7c96b3",
+      "tamanho": 61788
     }
   ],
-  "em": 1798854839392
+  "em": 1798857521299
 }
