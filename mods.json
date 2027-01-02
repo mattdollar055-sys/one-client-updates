@@ -30,12 +30,12 @@
     {
       "id": "oneclas",
       "nome": "Clãs",
-      "versao": "1.0.2",
+      "versao": "1.0.3",
       "texto": "Tecla Ç ou F6 abre. /c fala só com o clã.",
-      "arquivo": "oneclas-neoforge-1.21.1-1.0.2.jar",
+      "arquivo": "oneclas-neoforge-1.21.1-1.0.3.jar",
       "prefixo": "oneclas-neoforge-",
-      "sha256": "31ebdb474237a95b1ca66e152de5644f9ee7a927a24739610b23044496b9a597",
-      "tamanho": 611566
+      "sha256": "4cfbdfffa438e37db661a0e5f643facd2c1f1fc3b87dbd21eaf37edb8f47d859",
+      "tamanho": 611884
     },
     {
       "id": "onelogin",
@@ -96,12 +96,12 @@
     {
       "id": "onesistemas",
       "nome": "Mercado, troca e correio",
-      "versao": "1.0.1",
+      "versao": "1.0.2",
       "texto": "/mercado, /troca e /correio. Os antigos saem sozinhos.",
-      "arquivo": "onesistemas-neoforge-1.21.1-1.0.1.jar",
+      "arquivo": "onesistemas-neoforge-1.21.1-1.0.2.jar",
       "prefixo": "onesistemas-neoforge-",
-      "sha256": "c97c9b2ee4b2e53fc664ed040bf731663d84b3d58dc68979bef749e3f371fb2c",
-      "tamanho": 248857
+      "sha256": "fa232c79bad5aaf3cc0f2e3b194806afe4552a28e5b097cd3f10de6378751491",
+      "tamanho": 249211
     },
     {
       "id": "onechefes",
@@ -116,32 +116,32 @@
     {
       "id": "onespawn",
       "nome": "Spawn",
-      "versao": "3.1.0",
-      "texto": "Spawn nas costas de uma tartaruga gigante: praça, árvore com o ONE, portais dentro do casco, arena e barracas. Da equipe, /onespawn define o spawn ali.",
-      "arquivo": "onespawn-neoforge-1.21.1-3.1.0.jar",
+      "versao": "3.2.0",
+      "texto": "Spawn nas costas de uma tartaruga gigante: praça, árvore com o ONE, portais dentro do casco, entrada da mina, arena e barracas. Da equipe, /onespawn define o spawn ali.",
+      "arquivo": "onespawn-neoforge-1.21.1-3.2.0.jar",
       "prefixo": "onespawn-neoforge-",
-      "sha256": "e6b1e9ab3559951ba7f9730c1e6a8df5c248092c21c03e48e0bc8fd4a0964df3",
-      "tamanho": 755802
+      "sha256": "01c7bb9421f867b55964e274d0b4eecc44b4e0eecbc861c670d85bdb504627df",
+      "tamanho": 806302
     },
     {
       "id": "oneplacar",
       "nome": "Placar",
-      "versao": "1.4.0",
-      "texto": "O placar do lado da tela com bordinha, ícones e tudo alinhado. /scoreboard esconde e mostra.",
-      "arquivo": "oneplacar-neoforge-1.21.1-1.4.0.jar",
+      "versao": "1.5.0",
+      "texto": "O placar do lado da tela com bordinha, ícones e tudo alinhado. /placar esconde e mostra.",
+      "arquivo": "oneplacar-neoforge-1.21.1-1.5.0.jar",
       "prefixo": "oneplacar-neoforge-",
-      "sha256": "25e0972bb49506db250990aa290d63cae2855b71b0121d8f7783b8904243a306",
-      "tamanho": 61585
+      "sha256": "6924f85de695b5cf6567bd7ca6ad3de0a31f034ead9eecedaa8553441ac1ede0",
+      "tamanho": 68280
     },
     {
       "id": "oneranks",
       "nome": "Ranks",
-      "versao": "1.0.1",
-      "texto": "/rankup abre. Dez ranks com metas dos mods e vantagens.",
-      "arquivo": "oneranks-neoforge-1.21.1-1.0.1.jar",
+      "versao": "2.0.0",
+      "texto": "/rankup abre. Doze ranks: cada um abre um mundo novo e dá mais vantagens.",
+      "arquivo": "oneranks-neoforge-1.21.1-2.0.0.jar",
       "prefixo": "oneranks-neoforge-",
-      "sha256": "16090c2546cf9f915020a7e2c96e784e8c276d77f7ae672dae8d4ce5fd7c96b3",
-      "tamanho": 61788
+      "sha256": "86a18d0d48eefb322582fe960e8e3ab525417ae916d5bb653a1db2fd86be6d3d",
+      "tamanho": 65148
     },
     {
       "id": "onecrafts",
@@ -162,12 +162,12 @@
     {
       "id": "onezonas",
       "nome": "Zonas protegidas",
-      "versao": "1.1.0",
+      "versao": "1.1.1",
       "texto": "/zonas abre, só para a equipe. Áreas protegidas com nome na chegada e arenas de PvP sem fuga.",
-      "arquivo": "onezonas-neoforge-1.21.1-1.1.0.jar",
+      "arquivo": "onezonas-neoforge-1.21.1-1.1.1.jar",
       "prefixo": "onezonas-neoforge-",
-      "sha256": "b55efae4559dc0c99ce7f22ee929683aa0bb4d7e492bc3e2f2215d11a904c402",
-      "tamanho": 126181,
+      "sha256": "e1639ea54f71d3699c61b2ca965e09323fbcc37f06770a49cadc0611d6c9850d",
+      "tamanho": 126575,
       "aposenta": [
         {
           "nome": "ArtemisSafeZone",
@@ -178,19 +178,69 @@
     {
       "id": "onetags",
       "nome": "Tags",
-      "versao": "2.0.0",
+      "versao": "2.0.1",
       "texto": "/tags para escolher a sua, /tagadmin para a equipe criar tags animadas e dar permissões.",
-      "arquivo": "onetags-neoforge-1.21.1-2.0.0.jar",
+      "arquivo": "onetags-neoforge-1.21.1-2.0.1.jar",
       "prefixo": "onetags-neoforge-",
-      "sha256": "eeedf0f9f918c297789f0091f39bc81566b56223de1672fb47abfd6a528a15e8",
-      "tamanho": 144871,
+      "sha256": "e412b15ced5ef9dcf8ef2ef9fa135a407aa8fd1228e5147406d8643fc462a8dc",
+      "tamanho": 146178,
       "aposenta": [
         {
           "nome": "ArtemisTags",
           "prefixo": "ArtemisTags-"
         }
       ]
+    },
+    {
+      "id": "onemundos",
+      "nome": "Mundos e mina",
+      "versao": "1.0.0",
+      "texto": "/mundos abre. A mina nasce de novo a cada hora, e a equipe refaz qualquer mundo quando faltar minério.",
+      "arquivo": "onemundos-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onemundos-neoforge-",
+      "sha256": "07a05ad1d2f34711fb29d2c07d1397b0f58d41d8243174f6f1806c46d8cd454a",
+      "tamanho": 78102
+    },
+    {
+      "id": "onechat",
+      "nome": "Chat",
+      "versao": "1.0.0",
+      "texto": "Abas para global, local, clã, tell, mercado e avisos. /chat escolhe o que aparece e /bemvindo abre a carta de chegada.",
+      "arquivo": "onechat-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onechat-neoforge-",
+      "sha256": "072ff597ee783b63459c54fd7dfb688f5e2b32f3805c55f3eb189b5bf0a06877",
+      "tamanho": 131592,
+      "aposenta": [
+        {
+          "nome": "ArtemisChat",
+          "prefixo": "ArtemisChat-"
+        },
+        {
+          "nome": "ArtemisWelcome",
+          "prefixo": "ArtemisWelcome-"
+        }
+      ]
+    },
+    {
+      "id": "onelimpeza",
+      "nome": "Mendigo da limpeza",
+      "versao": "1.0.0",
+      "texto": "Recolhe o chão de todos os mundos e avisa antes. /achados abre a carroça para pegar de volta.",
+      "arquivo": "onelimpeza-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onelimpeza-neoforge-",
+      "sha256": "6a44d78a168aadc329c579686631d32f77e41d0e866cef5d99f43ce9a3caa9d8",
+      "tamanho": 23401
+    },
+    {
+      "id": "onetempo",
+      "nome": "Tempo online",
+      "versao": "1.0.0",
+      "texto": "/tempo abre. Cada hora jogada dá moedas e horas para gastar na lojinha.",
+      "arquivo": "onetempo-neoforge-1.21.1-1.0.0.jar",
+      "prefixo": "onetempo-neoforge-",
+      "sha256": "4d8a96425261d30c3a19ebcdc2a4f2bcfaf84773e245cc28bb881690b6e111e4",
+      "tamanho": 66998
     }
   ],
-  "em": 1798876616275
+  "em": 1798880348904
 }
