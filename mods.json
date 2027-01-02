@@ -224,12 +224,12 @@
     {
       "id": "onelimpeza",
       "nome": "Mendigo da limpeza",
-      "versao": "1.0.0",
+      "versao": "1.0.1",
       "texto": "Recolhe o chão de todos os mundos e avisa antes. /achados abre a carroça para pegar de volta.",
-      "arquivo": "onelimpeza-neoforge-1.21.1-1.0.0.jar",
+      "arquivo": "onelimpeza-neoforge-1.21.1-1.0.1.jar",
       "prefixo": "onelimpeza-neoforge-",
-      "sha256": "6a44d78a168aadc329c579686631d32f77e41d0e866cef5d99f43ce9a3caa9d8",
-      "tamanho": 23401
+      "sha256": "c8c6e4e1cf7e6d0326677ef86f0fc18a8ab6381da7dfa7aa595a17c8881ee3c3",
+      "tamanho": 13840
     },
     {
       "id": "onetempo",
@@ -242,5 +242,5 @@
       "tamanho": 66998
     }
   ],
-  "em": 1798880348904
+  "em": 1798914241881
 }
