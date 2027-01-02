@@ -162,12 +162,12 @@
     {
       "id": "onezonas",
       "nome": "Zonas protegidas",
-      "versao": "1.1.2",
+      "versao": "1.1.3",
       "texto": "/zonas abre, só para a equipe. Áreas protegidas com nome na chegada e arenas de PvP sem fuga.",
-      "arquivo": "onezonas-neoforge-1.21.1-1.1.2.jar",
+      "arquivo": "onezonas-neoforge-1.21.1-1.1.3.jar",
       "prefixo": "onezonas-neoforge-",
-      "sha256": "53b7e5dfb9671e86fede26967122235a4e9ea31fe4e5d343327daa0d68d0f324",
-      "tamanho": 126548,
+      "sha256": "70d15b13fd4e6bad07b5f46504e5161cdca58d6d8b4ad47ea3d8eff75b7277af",
+      "tamanho": 126849,
       "aposenta": [
         {
           "nome": "ArtemisSafeZone",
@@ -178,12 +178,12 @@
     {
       "id": "onetags",
       "nome": "Tags",
-      "versao": "2.0.2",
+      "versao": "2.0.3",
       "texto": "/tags para escolher a sua, /tagadmin para a equipe criar tags animadas e dar permissões.",
-      "arquivo": "onetags-neoforge-1.21.1-2.0.2.jar",
+      "arquivo": "onetags-neoforge-1.21.1-2.0.3.jar",
       "prefixo": "onetags-neoforge-",
-      "sha256": "b1980780c0e802627d3e767a537d7ead62c52ba8e380eeacdfc254f209cd4a79",
-      "tamanho": 146176,
+      "sha256": "b16586efc8662c61a748c3917deba89725e35ce84a23677bdcae928063f0784d",
+      "tamanho": 146957,
       "aposenta": [
         {
           "nome": "ArtemisTags",
@@ -204,12 +204,12 @@
     {
       "id": "onechat",
       "nome": "Chat",
-      "versao": "1.0.2",
+      "versao": "1.0.3",
       "texto": "Abas para global, local, clã, tell, mercado e avisos. /chat escolhe o que aparece e /bemvindo abre a carta de chegada.",
-      "arquivo": "onechat-neoforge-1.21.1-1.0.2.jar",
+      "arquivo": "onechat-neoforge-1.21.1-1.0.3.jar",
       "prefixo": "onechat-neoforge-",
-      "sha256": "229d92deda403472985ab1e04375f68121dd1b8e7178ba9174ff6e40b3a1f810",
-      "tamanho": 132939,
+      "sha256": "5b35edafe54f7f56f2e210f11ab678fc51633c9b9492c5fdb536bff94b349f65",
+      "tamanho": 139164,
       "aposenta": [
         {
           "nome": "ArtemisChat",
@@ -252,5 +252,5 @@
       "tamanho": 25732
     }
   ],
-  "em": 1798916815401
+  "em": 1798917264676
 }
