@@ -204,12 +204,12 @@
     {
       "id": "onechat",
       "nome": "Chat",
-      "versao": "1.0.1",
+      "versao": "1.0.2",
       "texto": "Abas para global, local, clã, tell, mercado e avisos. /chat escolhe o que aparece e /bemvindo abre a carta de chegada.",
-      "arquivo": "onechat-neoforge-1.21.1-1.0.1.jar",
+      "arquivo": "onechat-neoforge-1.21.1-1.0.2.jar",
       "prefixo": "onechat-neoforge-",
-      "sha256": "3189590919ddd4270f6c99fe66aabe3945bdbb45d88b86feb44c647977481d9e",
-      "tamanho": 131580,
+      "sha256": "229d92deda403472985ab1e04375f68121dd1b8e7178ba9174ff6e40b3a1f810",
+      "tamanho": 132939,
       "aposenta": [
         {
           "nome": "ArtemisChat",
@@ -224,12 +224,12 @@
     {
       "id": "onelimpeza",
       "nome": "Mendigo da limpeza",
-      "versao": "1.0.1",
+      "versao": "1.0.2",
       "texto": "Recolhe o chão de todos os mundos e avisa antes. /achados abre a carroça para pegar de volta.",
-      "arquivo": "onelimpeza-neoforge-1.21.1-1.0.1.jar",
+      "arquivo": "onelimpeza-neoforge-1.21.1-1.0.2.jar",
       "prefixo": "onelimpeza-neoforge-",
-      "sha256": "c8c6e4e1cf7e6d0326677ef86f0fc18a8ab6381da7dfa7aa595a17c8881ee3c3",
-      "tamanho": 13840
+      "sha256": "fc91a487351b3a4b3ecc41dc87211bdab0520f56ae1e88ebd9affc81049dff20",
+      "tamanho": 14146
     },
     {
       "id": "onetempo",
@@ -252,5 +252,5 @@
       "tamanho": 25732
     }
   ],
-  "em": 1798916437890
+  "em": 1798916815401
 }
