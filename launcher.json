@@ -1,11 +1,11 @@
 {
   "formato": "one-launcher-1",
-  "build": 317,
-  "nome": "3.17",
-  "arquivo": "launcher-317-46bfb650.asar",
-  "tamanho": 23185600,
-  "sha256": "46bfb650798c72b0365b12c20cdbda2dc3d3c711c602358e0415c873e626540e",
+  "build": 318,
+  "nome": "3.18",
+  "arquivo": "launcher-318-af870529.asar",
+  "tamanho": 23211282,
+  "sha256": "af8705291d2f6ed3358d6d358ebdf42a6700578287cc538ac5451928a8126dae",
   "electron": 35,
-  "texto": "Telas maiores, mais opções de FPS e só a capa comprada fica liberada.",
-  "publicadoEm": 1798867197200
+  "texto": "Cara nova: cores da paisagem, botão de jogar grande e telas mais bonitas.",
+  "publicadoEm": 1798867984726
 }
