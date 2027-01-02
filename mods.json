@@ -194,22 +194,22 @@
     {
       "id": "onemundos",
       "nome": "Mundos e mina",
-      "versao": "1.0.1",
-      "texto": "/mundos abre. A mina nasce de novo a cada hora, e a equipe refaz qualquer mundo quando faltar minério.",
-      "arquivo": "onemundos-neoforge-1.21.1-1.0.1.jar",
+      "versao": "1.0.2",
+      "texto": "/mundos abre, só para a equipe. A mina nasce de novo a cada hora, e a equipe refaz qualquer mundo quando faltar minério.",
+      "arquivo": "onemundos-neoforge-1.21.1-1.0.2.jar",
       "prefixo": "onemundos-neoforge-",
-      "sha256": "e874b8cae4b4a1a2eda92ec49a7cbbc108b9c3ff03cbe27d1ddd2775e77821a1",
-      "tamanho": 78096
+      "sha256": "7902b33e2010bd6957d5a2b46bda1b85cbba0cc2ceff51856a2482ee1b309849",
+      "tamanho": 78242
     },
     {
       "id": "onechat",
       "nome": "Chat",
-      "versao": "1.0.3",
+      "versao": "1.0.4",
       "texto": "Abas para global, local, clã, tell, mercado e avisos. /chat escolhe o que aparece e /bemvindo abre a carta de chegada.",
-      "arquivo": "onechat-neoforge-1.21.1-1.0.3.jar",
+      "arquivo": "onechat-neoforge-1.21.1-1.0.4.jar",
       "prefixo": "onechat-neoforge-",
-      "sha256": "5b35edafe54f7f56f2e210f11ab678fc51633c9b9492c5fdb536bff94b349f65",
-      "tamanho": 139164,
+      "sha256": "b7f064e921cb10f2fcce737e73427098a6a91bdee5c0e38f7d0bf6f6dcf978c6",
+      "tamanho": 139155,
       "aposenta": [
         {
           "nome": "ArtemisChat",
@@ -252,5 +252,5 @@
       "tamanho": 25732
     }
   ],
-  "em": 1798917264676
+  "em": 1798917903443
 }
