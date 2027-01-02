@@ -14,12 +14,12 @@
     {
       "id": "dominios",
       "nome": "Terrenos",
-      "versao": "1.1.1",
+      "versao": "1.1.2",
       "texto": "Tecla H abre. /rank mostra o ranking dos terrenos.",
-      "arquivo": "terrenos-neoforge-1.21.1-1.1.1.jar",
+      "arquivo": "terrenos-neoforge-1.21.1-1.1.2.jar",
       "prefixo": "terrenos-neoforge-",
-      "sha256": "eb55e2194e79c401a67b6f8c99cad440851ce7f5788026882d1285e420973faa",
-      "tamanho": 401963,
+      "sha256": "159d1342ae6bd51921a460e27063107f5f44a440e505e7a9867c3047f37f2962",
+      "tamanho": 401792,
       "aposenta": [
         {
           "nome": "Artemis Lands",
@@ -144,5 +144,5 @@
       "tamanho": 61788
     }
   ],
-  "em": 1798866848184
+  "em": 1798868979119
 }
