@@ -116,12 +116,12 @@
     {
       "id": "onespawn",
       "nome": "Spawn",
-      "versao": "1.1.0",
+      "versao": "2.0.0",
       "texto": "Ilha com arena, portais, pódio do top 3 e barracas. Da equipe, /onespawn define o spawn ali.",
-      "arquivo": "onespawn-neoforge-1.21.1-1.1.0.jar",
+      "arquivo": "onespawn-neoforge-1.21.1-2.0.0.jar",
       "prefixo": "onespawn-neoforge-",
-      "sha256": "8a55bd8fc21ea45b16521503380dc94adcc5f4cd15f8ef5a9b4116d5afa1212d",
-      "tamanho": 778079
+      "sha256": "a9d7721de4cc27583b1171a15a7e9a8094c28fa138ac0515d54ff9bb84154a8f",
+      "tamanho": 1106518
     },
     {
       "id": "oneplacar",
@@ -144,5 +144,5 @@
       "tamanho": 61788
     }
   ],
-  "em": 1798860712068
+  "em": 1798862390249
 }
