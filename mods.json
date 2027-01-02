@@ -146,12 +146,12 @@
     {
       "id": "onecrafts",
       "nome": "Bancada de crafts",
-      "versao": "1.0.1",
+      "versao": "1.0.2",
       "texto": "/crafts abre, só para a equipe. Bloqueia e muda crafts e bane itens.",
-      "arquivo": "onecrafts-neoforge-1.21.1-1.0.1.jar",
+      "arquivo": "onecrafts-neoforge-1.21.1-1.0.2.jar",
       "prefixo": "onecrafts-neoforge-",
-      "sha256": "8c9632b478da9127b246cb20249170eb008d4bd69e454aa1f7f1b1476f470fc7",
-      "tamanho": 101906,
+      "sha256": "0176f1f6865a3dc4385ed28ab617d77a2ee494e59e14417b38b2edfe89bf3fbf",
+      "tamanho": 105073,
       "aposenta": [
         {
           "nome": "OneCraftManager",
@@ -204,12 +204,12 @@
     {
       "id": "onechat",
       "nome": "Chat",
-      "versao": "1.0.4",
+      "versao": "1.0.5",
       "texto": "Abas para global, local, clã, tell, mercado e avisos. /chat escolhe o que aparece e /bemvindo abre a carta de chegada.",
-      "arquivo": "onechat-neoforge-1.21.1-1.0.4.jar",
+      "arquivo": "onechat-neoforge-1.21.1-1.0.5.jar",
       "prefixo": "onechat-neoforge-",
-      "sha256": "b7f064e921cb10f2fcce737e73427098a6a91bdee5c0e38f7d0bf6f6dcf978c6",
-      "tamanho": 139155,
+      "sha256": "3082c9e095b40bda54adb14ebe5c4efc63ce9a707a3ca826d8ee56eb06013952",
+      "tamanho": 139454,
       "aposenta": [
         {
           "nome": "ArtemisChat",
@@ -252,5 +252,5 @@
       "tamanho": 25732
     }
   ],
-  "em": 1798918923285
+  "em": 1798920007978
 }
